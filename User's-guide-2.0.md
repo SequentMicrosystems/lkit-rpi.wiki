@@ -212,20 +212,44 @@ The board can be calibrated without a source of analog signals, by calibrating f
 routing the calibrated outputs to corresponding inputs. The following commands are available for
 calibration:
 
-CALIBRATE 0-10V INPUTS: megaind <id> uincal <value>
+Calibrate 0-10V Inputs:
+```bash
+megaind <id> uincal <value>
+```
 
-RESET CALIBRATION OF 0-10V INPUTS: megaind <id> uncalrst
+Reset Calibration Of 0-10V Inputs:
+```bash
+megaind <id> uncalrst
+```
 
-CALIBRATE 4-20mA INPUTS: megaind <id> iincal <value>
+Calibrate 4-20mA Inputs:
+```bash
+megaind <id> iincal <value>
+```
 
-RESET CALIBRATION OF 4-20mA INPUTS: megaind <id> iincalrst
+Reset Calibration Of 4-20mA Inputs:
+```bash
+megaind <id> iincalrst
+```
 
-CALIBRATE 0-10V OUTPUTS: megaind <id> uoutcal <value>
+Calibrate 0-10V Outputs:
+```bash
+megaind <id> uoutcal <value>
+```
 
-RESET CALIBRATION OF 0-10V OUTPUTS: megaind <id> uoutcalrst
+Reset Calibration Of 0-10V Outputs:
+```bash
+megaind <id> uoutcalrst
+```
 
-CALIBRATE 4-20mA OUTPUTS: megaind <id> ioutcal <value>
+Calibrate 4-20mA Outputs:
+```bash
+megaind <id> ioutcal <value>
+```
 
-RESET CALIBRATION OF 4-20mA INPUTS: megaind <id> ioutcalrst
+Reset Calibration Of 4-20mA Inputs:
+```bash
+megaind <id> ioutcalrst
+```
 
 
